@@ -18,13 +18,13 @@ abstract class EncryptedElementWriter extends EncryptedElement
     protected $blockEncryptionAlgorithm = XMLSecurityKey::AES128_CBC;
 
     /** @var string */
-    protected $keyTransportEncryption = XMLSecurityKey::RSA_1_5;
+    protected $keyTransportEncryption = XMLSecurityKey::RSA_OAEP_MGF1P;
 
     /**
      * @param string $blockEncryptionAlgorithm
      * @param string $keyTransportEncryption
      */
-    public function __construct($blockEncryptionAlgorithm = XMLSecurityKey::AES128_CBC, $keyTransportEncryption = XMLSecurityKey::RSA_1_5)
+    public function __construct($blockEncryptionAlgorithm = XMLSecurityKey::AES128_CBC, $keyTransportEncryption = XMLSecurityKey::RSA_OAEP_MGF1P)
     {
         $this->blockEncryptionAlgorithm = $blockEncryptionAlgorithm;
         $this->keyTransportEncryption = $keyTransportEncryption;
